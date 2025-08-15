@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FP Selection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">SEM NOME</div>
+    <nav class="menu">
+      <a href="#">Home</a>
+      <a href="#carros">Carros</a>
+      <a href="#contato">Fale Conosco</a>
+    </nav>
+  </header>
+
+  <main id="carros" class="hero">
+    <div class="count">
+      <span id="current">01</span>
+      <div class="bars">
+        <i class="bar"></i><i class="bar"></i><i class="bar"></i>
+      </div>
+    </div>
+
+    <button class="nav-btn prev" aria-label="Anterior">
+      <span>&larr;</span>
+    </button>
+
+    <section class="stage">
+      <img id="carImg" src="ferrari.png" alt="Carro" />
+      <div class="copy">
+        <small id="badge">Único Dono</small>
+        <h1 id="title">Ferrari</h1>
+        <p id="desc">
+          Carro esportivo de alto desempenho com design icônico e resposta imediata do motor.
+        </p>
+        <a id="cta" class="cta" href="#" target="_blank" rel="noopener">SAIBA MAIS</a>
+      </div>
+    </section>
+
+    <button class="nav-btn next" aria-label="Próximo">
+      <span>&rarr;</span>
+    </button>
+
+    <div class="dots"></div>
+  </main>
+
+  <footer id="contato" class="footer">
+    <p>© SEM NOME Selection — vitrine de carros</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
